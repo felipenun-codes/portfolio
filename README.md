@@ -1,35 +1,71 @@
-# Portfólio — Felipe Nunes
 
-Site pessoal com foco em tecnologia, programação, projetos acadêmicos e interesses pessoais.
+# 🌐 Portfólio Pessoal
 
-## Tecnologias
-HTML5, CSS3 (Flexbox e Grid), JavaScript e GitHub.
+Site pessoal desenvolvido para apresentar minha trajetória, conhecimentos em tecnologia, projetos acadêmicos e interesses pessoais.
 
-## Páginas
-- index.html: apresentação, tecnologias, SentinelaLog, Semáforo Inteligente, interesses, artistas e galeria.
-- sobre.html: trajetória, objetivos e links de estudo.
-- projetos.html: SentinelaLog, Semáforo Inteligente e portfólio.
+## 🔗 Acesse o site
 
-## Funcionalidades
-Tema claro/escuro, galeria ampliável, movimento da foto com mouse e rolagem, layout responsivo.
+[Visualizar portfólio](https://felipenun-codes.github.io/portfolio/)
 
-## Executar
-Abra a pasta no VS Code e execute index.html com Live Server. Adicione as fotos à pasta imagens conforme os nomes em imagens/LEIA-ME.txt.
+## 📌 Sobre o projeto
 
-## Publicação
-Crie um repositório público no GitHub, publique com GitHub Pages e faça commits reais de atualização deste README. Valide as três páginas no https://validator.w3.org/ antes da entrega.
+O projeto foi desenvolvido com o objetivo de praticar meus conhecimentos em desenvolvimento web e criar um espaço digital para apresentar meus projetos e minha evolução na área de tecnologia.
 
-Autor: Felipe Nunes — https://github.com/felipenun-codes
+## 🛠️ Tecnologias utilizadas
 
-## Atualização da apresentação
+- HTML5 — Estrutura das páginas.
+- CSS3 — Estilização e responsividade.
+- JavaScript — Interatividade.
+- GitHub Pages — Hospedagem do site.
 
-A foto acompanha a rolagem da área profissional em telas maiores com CSS sticky e reage ao ponteiro com JavaScript. Em telas pequenas permanece no fluxo normal. A preferência de redução de movimento é respeitada. Hobbies, artistas e galeria ficam depois dos projetos.
+## ⚙️ Funcionalidades
 
-## Atualização visual
-Paleta marrom café e dourado, com Flamengo na seção de interesses pessoais.
+- Layout responsivo.
+- Alternância entre tema claro e escuro.
+- Navegação entre páginas.
+- Apresentação de projetos acadêmicos.
+- Seção de interesses pessoais.
+- Interface com tons de marrom e dourado.
+- Integração com o perfil do GitHub.
 
-## Galeria e interesses
-Galeria: Shows (foto2.jpeg), Viagens (foto1.jpeg) e Memórias (foto3.jpeg). A página Sobre mim inclui uma seção sobre o Flamengo.
+## 📄 Páginas
 
-## Semáforo Inteligente
-Projeto em equipe, em desenvolvimento, voltado à acessibilidade no Recife, com proposta de sinalização sonora adaptável à quantidade de pessoas ao redor.
+- **Início:** apresentação geral, tecnologias e interesses.
+- **Sobre mim:** trajetória pessoal e acadêmica.
+- **Projetos:** apresentação dos projetos desenvolvidos.
+
+## 📁 Estrutura do projeto
+
+    portfolio/
+    ├── index.html
+    ├── sobre.html
+    ├── projetos.html
+    ├── style.css
+    ├── script.js
+    ├── README.md
+    └── imagens/
+
+## 🚀 Como executar
+
+1. Baixe ou clone este repositório.
+2. Abra a pasta do projeto.
+3. Execute o arquivo index.html no navegador.
+
+Não é necessário instalar dependências.
+
+## 📈 Melhorias futuras
+
+- Adicionar novos projetos.
+- Aprimorar a interface.
+- Melhorar a acessibilidade.
+- Implementar novas funcionalidades.
+
+## 👨‍💻 Desenvolvedor
+
+**Felipe Nunes**
+
+[GitHub](https://github.com/felipenun-codes)
+
+---
+
+Projeto desenvolvido para fins de aprendizado e evolução no desenvolvimento web.
