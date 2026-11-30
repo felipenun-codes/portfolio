@@ -1,0 +1,508 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	--fundo: #21160f;
+	--cartao: #352419;
+	--texto: #f5e8d3;
+	--secundario: #d7c3a9;
+	--destaque: #dfbb79;
+	--borda: #63472e;
+	--botao: #21160f;
+	background: var(--fundo);
+	color: var(--texto);
+	font: 16px/1.7 Arial,sans-serif;
+}
+
+body.claro {
+	--fundo: #f5e8d3;
+	--cartao: #fff8ec;
+	--texto: #352419;
+	--secundario: #654b36;
+	--destaque: #80551f;
+	--borda: #d8bd95;
+	--botao: #fff8ec;
+}
+
+header,footer {
+	background: var(--cartao);
+	padding: 24px 8%;
+	border-bottom: 1px solid var(--borda);
+}
+
+header,nav {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+header h1 {
+	font-size: 26px;
+}
+
+nav a {
+	color: var(--texto);
+}
+
+nav a[aria-current],nav a:hover,span {
+	color: var(--destaque);
+}
+
+a {
+	color: var(--destaque);
+	text-decoration: none;
+}
+
+a:focus-visible,button:focus-visible {
+	outline: 2px solid var(--destaque);
+	outline-offset: 4px;
+}
+
+main {
+	width: 85%;
+	max-width: 1200px;
+	margin: auto;
+}
+
+section {
+	padding: 65px 0;
+	border-bottom: 1px solid var(--borda);
+}
+
+h2 {
+	font-size: 36px;
+	line-height: 1.2;
+	margin-bottom: 20px;
+}
+
+h3 {
+	margin-bottom: 10px;
+}
+
+p {
+	color: var(--secundario);
+	margin-bottom: 15px;
+}
+
+.subtitulo {
+	color: var(--destaque);
+	font-size: 12px;
+	letter-spacing: 2px;
+	font-weight: bold;
+}
+
+.inicio {
+	display: flex;
+	align-items: center;
+	gap: 60px;
+	min-height: 80vh;
+}
+
+.texto-inicio {
+	flex: 1;
+	min-width: 0;
+}
+
+.texto-inicio h2 {
+	font-size: clamp(36px,5vw,65px);
+}
+
+.texto-inicio h3 {
+	color: var(--destaque);
+	font-size: 24px;
+}
+
+.container-perfil {
+	flex: 0 1 350px;
+	min-width: 0;
+	perspective: 1000px;
+}
+
+.foto-perfil {
+	width: 350px;
+	max-width: 100%;
+	height: 450px;
+	object-fit: cover;
+	border-radius: 20px;
+	border: 1px solid var(--borda);
+	transition: transform .15s ease-out;
+	box-shadow: 0 15px 40px #0004;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+}
+
+button,.botao {
+	display: inline-block;
+	background: var(--destaque);
+	color: var(--botao);
+	border: 1px solid var(--destaque);
+	border-radius: 7px;
+	padding: 12px 20px;
+	font: bold 14px Arial,sans-serif;
+	cursor: pointer;
+}
+
+.botao {
+	margin-top: 15px;
+}
+
+.secundario {
+	background: transparent;
+	color: var(--texto);
+	border-color: var(--borda);
+}
+
+.tecnologias {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 20px 0;
+}
+
+.tecnologias span {
+	border: 1px solid var(--borda);
+	padding: 5px 12px;
+	border-radius: 6px;
+}
+
+.grade {
+	display: grid;
+	grid-template-columns: repeat(3,minmax(0,1fr));
+	gap: 24px;
+	margin-top: 25px;
+}
+
+.quatro {
+	grid-template-columns: repeat(4,minmax(0,1fr));
+}
+
+.cartao,.projeto {
+	background: var(--cartao);
+	border: 1px solid var(--borda);
+	border-radius: 15px;
+	overflow: hidden;
+}
+
+.cartao {
+	transition: transform .25s,border-color .25s;
+}
+
+.cartao:hover {
+	transform: translateY(-5px);
+	border-color: var(--destaque);
+}
+
+.cartao img {
+	width: 100%;
+	height: 280px;
+	object-fit: cover;
+}
+
+.conteudo,.projeto {
+	padding: 24px;
+}
+
+.conteudo h3,.projeto h3 {
+	color: var(--destaque);
+}
+
+.artistas {
+	text-align: center;
+}
+
+.artistas img {
+	object-position: center top;
+}
+
+.fotos-pessoais img {
+	width: 100%;
+	height: 350px;
+	object-fit: cover;
+	border-radius: 12px;
+}
+
+.botao-foto {
+	padding: 0;
+	border: 0;
+	background: transparent;
+	width: 100%;
+}
+
+figcaption {
+	text-align: center;
+	color: var(--secundario);
+}
+
+dialog {
+	position: fixed;
+	margin: auto;
+	max-width: 90vw;
+	max-height: 90vh;
+	padding: 20px;
+	background: var(--cartao);
+	color: var(--texto);
+	border: 1px solid var(--borda);
+	border-radius: 12px;
+}
+
+dialog::backdrop {
+	background: #000d;
+}
+
+#foto-ampliada {
+	max-height: 72vh;
+	object-fit: contain;
+	margin: auto;
+}
+
+#fechar-foto {
+	display: block;
+	margin: 0 0 12px auto;
+}
+
+.linha-tempo {
+	border-left: 2px solid var(--destaque);
+	padding-left: 25px;
+}
+
+ul {
+	padding-left: 25px;
+	margin: 15px 0;
+}
+
+li {
+	color: var(--secundario);
+}
+
+footer {
+	text-align: center;
+}
+
+footer p {
+	margin-top: 15px;
+}
+
+@media(max-width:900px) {
+	.inicio {
+		flex-direction: column-reverse;
+		text-align: center;
+		gap: 30px;
+	}
+
+	.container-perfil {
+		flex: auto;
+	}
+
+	.foto-perfil {
+		width: 300px;
+		height: 400px;
+	}
+
+	.grade {
+		grid-template-columns: repeat(2,minmax(0,1fr));
+	}
+
+	.tecnologias {
+		justify-content: center;
+	}
+
+}
+
+@media(max-width:600px) {
+	header,nav {
+		justify-content: center;
+	}
+
+	main {
+		width: 90%;
+	}
+
+	section {
+		padding: 40px 0;
+	}
+
+	.grade {
+		grid-template-columns: 1fr;
+	}
+
+	.artistas,.quatro {
+		grid-template-columns: repeat(2,minmax(0,1fr));
+		gap: 12px;
+	}
+
+	.artistas img {
+		height: 180px;
+	}
+
+	.conteudo {
+		padding: 15px;
+	}
+
+	.foto-perfil {
+		width: 260px;
+		height: 350px;
+	}
+
+	h2 {
+		font-size: 28px;
+	}
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+
+	* {
+		transition: none !important;
+	}
+
+	.foto-perfil {
+		transform: none !important;
+	}
+
+}
+
+
+/* Foto fixa durante a rolagem da área profissional */
+.area-profissional {
+	display: grid;
+	grid-template-columns: minmax(0,1fr) minmax(0,350px);
+	gap: 48px;
+	align-items: start;
+}
+
+.conteudo-profissional {
+	min-width: 0;
+}
+
+.area-profissional .inicio {
+	min-height: 70vh;
+}
+
+.area-profissional .container-perfil {
+	position: sticky;
+	top: 32px;
+	align-self: start;
+	margin-top: 65px;
+	padding: 20px 12px;
+}
+
+.foto-perfil {
+	transform: translate3d(var(--mouse-x,0px),var(--mouse-y,0px),0) rotateY(var(--giro-y,0deg)) rotateX(var(--giro-x,0deg));
+	will-change: transform;
+}
+
+.area-profissional .quatro {
+	grid-template-columns: repeat(2,minmax(0,1fr));
+}
+
+.vida-pessoal {
+	scroll-margin-top: 20px;
+}
+
+.artistas {
+	grid-template-columns: repeat(6,minmax(0,1fr));
+	gap: 14px;
+}
+
+.artistas img {
+	height: 180px;
+}
+
+.artistas .conteudo {
+	padding: 12px;
+}
+
+.artistas h3 {
+	font-size: 16px;
+}
+
+.artistas p {
+	font-size: 13px;
+}
+
+@media(max-width:900px) {
+	.area-profissional {
+		grid-template-columns: minmax(0,1fr) minmax(0,240px);
+		gap: 20px;
+	}
+
+	.area-profissional .inicio {
+		text-align: left;
+	}
+
+	.area-profissional .container-perfil {
+		top: 20px;
+	}
+
+	.area-profissional .foto-perfil {
+		height: 300px;
+	}
+
+	.artistas {
+		grid-template-columns: repeat(3,minmax(0,1fr));
+	}
+
+}
+
+@media(max-width:600px) {
+	.area-profissional {
+		display: flex;
+		flex-direction: column;
+		gap: 0;
+	}
+
+	.area-profissional .container-perfil {
+		order: -1;
+		position: relative;
+		top: auto;
+		margin: 20px auto 0;
+	}
+
+	.area-profissional .inicio {
+		min-height: 0;
+		text-align: center;
+	}
+
+	.artistas {
+		grid-template-columns: repeat(2,minmax(0,1fr));
+	}
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+	.area-profissional .container-perfil {
+		position: relative;
+		top: auto;
+	}
+
+	.foto-perfil {
+		transform: none !important;
+	}
+
+}
+
+
+/* Detalhes dourados */
+.foto-perfil {
+	border-color: var(--destaque);
+	box-shadow: 0 15px 40px #0004,0 0 24px #d4a85e22;
+}
+
+header {
+	border-bottom-color: var(--destaque);
+}
